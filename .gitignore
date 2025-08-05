@@ -1,0 +1,8 @@
+# 忽略所有由 VS Code LaTeX Workshop 生成的本地编译文件
+/build/
+
+# 忽略 VS Code 编辑器自身的配置文件
+.vscode/
+
+# 忽略 Mac 系统自动生成的文件
+.DS_Store
